@@ -6,20 +6,11 @@ var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
 var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
-var __esm = (fn, res, err) => function __init() {
-  if (err) throw err[0];
-  try {
-    return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
-  } catch (e2) {
-    throw err = [e2], e2;
-  }
+var __esm = (fn, res) => function __init() {
+  return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
 };
 var __commonJS = (cb, mod) => function __require() {
-  try {
-    return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
-  } catch (e2) {
-    throw mod = 0, e2;
-  }
+  return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
 };
 var __export = (target2, all) => {
   for (var name in all)
@@ -91,7 +82,7 @@ var require_is = __commonJS({
 var require_messages = __commonJS({
   "../../node_modules/vscode-jsonrpc/lib/common/messages.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -100,16 +91,16 @@ var require_messages = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -127,7 +118,7 @@ var require_messages = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.Message = exports2.NotificationType9 = exports2.NotificationType8 = exports2.NotificationType7 = exports2.NotificationType6 = exports2.NotificationType5 = exports2.NotificationType4 = exports2.NotificationType3 = exports2.NotificationType2 = exports2.NotificationType1 = exports2.NotificationType0 = exports2.NotificationType = exports2.RequestType9 = exports2.RequestType8 = exports2.RequestType7 = exports2.RequestType6 = exports2.RequestType5 = exports2.RequestType4 = exports2.RequestType3 = exports2.RequestType2 = exports2.RequestType1 = exports2.RequestType = exports2.RequestType0 = exports2.AbstractMessageSignature = exports2.ParameterStructures = exports2.ResponseError = exports2.ErrorCodes = void 0;
     var is = __importStar(require_is());
@@ -1042,7 +1033,7 @@ var require_events = __commonJS({
 var require_cancellation = __commonJS({
   "../../node_modules/vscode-jsonrpc/lib/common/cancellation.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -1051,16 +1042,16 @@ var require_cancellation = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -1078,7 +1069,7 @@ var require_cancellation = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     var __importDefault = exports2 && exports2.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -1317,7 +1308,7 @@ var require_semaphore = __commonJS({
 var require_messageReader = __commonJS({
   "../../node_modules/vscode-jsonrpc/lib/common/messageReader.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -1326,16 +1317,16 @@ var require_messageReader = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -1353,7 +1344,7 @@ var require_messageReader = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     var __importDefault = exports2 && exports2.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -1559,7 +1550,7 @@ ${JSON.stringify(Object.fromEntries(headers))}`));
 var require_messageWriter = __commonJS({
   "../../node_modules/vscode-jsonrpc/lib/common/messageWriter.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -1568,16 +1559,16 @@ var require_messageWriter = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -1595,7 +1586,7 @@ var require_messageWriter = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     var __importDefault = exports2 && exports2.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -1868,7 +1859,7 @@ ${header}`);
 var require_connection = __commonJS({
   "../../node_modules/vscode-jsonrpc/lib/common/connection.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -1877,16 +1868,16 @@ var require_connection = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -1904,7 +1895,7 @@ var require_connection = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     var __importDefault = exports2 && exports2.__importDefault || function(mod) {
       return mod && mod.__esModule ? mod : { "default": mod };
     };
@@ -3690,7 +3681,7 @@ var require_main = __commonJS({
       })(WorkspaceEdit2 || (exports3.WorkspaceEdit = WorkspaceEdit2 = {}));
       var TextEditChangeImpl = (
         /** @class */
-        (function() {
+        function() {
           function TextEditChangeImpl2(edits, changeAnnotations) {
             this.edits = edits;
             this.changeAnnotations = changeAnnotations;
@@ -3764,7 +3755,7 @@ var require_main = __commonJS({
             }
           };
           return TextEditChangeImpl2;
-        })()
+        }()
       );
       var SnippetTextEdit2;
       (function(SnippetTextEdit3) {
@@ -3776,7 +3767,7 @@ var require_main = __commonJS({
       })(SnippetTextEdit2 || (exports3.SnippetTextEdit = SnippetTextEdit2 = {}));
       var ChangeAnnotations = (
         /** @class */
-        (function() {
+        function() {
           function ChangeAnnotations2(annotations) {
             this._annotations = annotations === void 0 ? /* @__PURE__ */ Object.create(null) : annotations;
             this._counter = 0;
@@ -3819,11 +3810,11 @@ var require_main = __commonJS({
             return id;
           };
           return ChangeAnnotations2;
-        })()
+        }()
       );
       var WorkspaceChange = (
         /** @class */
-        (function() {
+        function() {
           function WorkspaceChange2(workspaceEdit) {
             var _this = this;
             this._textEditChanges = /* @__PURE__ */ Object.create(null);
@@ -3986,7 +3977,7 @@ var require_main = __commonJS({
             }
           };
           return WorkspaceChange2;
-        })()
+        }()
       );
       exports3.WorkspaceChange = WorkspaceChange;
       var TextDocumentIdentifier2;
@@ -4718,7 +4709,7 @@ var require_main = __commonJS({
       })(TextDocument3 || (exports3.TextDocument = TextDocument3 = {}));
       var FullTextDocument3 = (
         /** @class */
-        (function() {
+        function() {
           function FullTextDocument4(uri, languageId, version, content) {
             this._uri = uri;
             this._languageId = languageId;
@@ -4820,7 +4811,7 @@ var require_main = __commonJS({
             configurable: true
           });
           return FullTextDocument4;
-        })()
+        }()
       );
       var Is2;
       (function(Is3) {
@@ -5481,7 +5472,7 @@ var require_protocol_inlayHint = __commonJS({
 var require_protocol_diagnostic = __commonJS({
   "../../node_modules/vscode-languageserver-protocol/lib/common/protocol.diagnostic.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -5490,16 +5481,16 @@ var require_protocol_diagnostic = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -5517,7 +5508,7 @@ var require_protocol_diagnostic = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.DiagnosticRefreshRequest = exports2.WorkspaceDiagnosticRequest = exports2.DocumentDiagnosticRequest = exports2.DocumentDiagnosticReportKind = exports2.DiagnosticServerCancellationData = void 0;
     var vscode_jsonrpc_1 = require_api();
@@ -5566,7 +5557,7 @@ var require_protocol_diagnostic = __commonJS({
 var require_protocol_notebook = __commonJS({
   "../../node_modules/vscode-languageserver-protocol/lib/common/protocol.notebook.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -5575,16 +5566,16 @@ var require_protocol_notebook = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -5602,7 +5593,7 @@ var require_protocol_notebook = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.DidCloseNotebookDocumentNotification = exports2.DidSaveNotebookDocumentNotification = exports2.DidChangeNotebookDocumentNotification = exports2.NotebookCellArrayChange = exports2.DidOpenNotebookDocumentNotification = exports2.NotebookDocumentSyncRegistrationType = exports2.NotebookDocument = exports2.NotebookCell = exports2.ExecutionSummary = exports2.NotebookCellKind = void 0;
     var vscode_languageserver_types_1 = require_main();
@@ -5832,7 +5823,7 @@ var require_protocol_textDocumentContent = __commonJS({
 var require_protocol = __commonJS({
   "../../node_modules/vscode-languageserver-protocol/lib/common/protocol.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -5841,16 +5832,16 @@ var require_protocol = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
-    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? (function(o2, v2) {
+    });
+    var __setModuleDefault = exports2 && exports2.__setModuleDefault || (Object.create ? function(o2, v2) {
       Object.defineProperty(o2, "default", { enumerable: true, value: v2 });
-    }) : function(o2, v2) {
+    } : function(o2, v2) {
       o2["default"] = v2;
     });
-    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ (function() {
+    var __importStar = exports2 && exports2.__importStar || /* @__PURE__ */ function() {
       var ownKeys = function(o2) {
         ownKeys = Object.getOwnPropertyNames || function(o3) {
           var ar = [];
@@ -5868,7 +5859,7 @@ var require_protocol = __commonJS({
         __setModuleDefault(result, mod);
         return result;
       };
-    })();
+    }();
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.CodeActionRequest = exports2.DocumentSymbolRequest = exports2.DocumentHighlightRequest = exports2.ReferencesRequest = exports2.DefinitionRequest = exports2.SignatureHelpRequest = exports2.SignatureHelpTriggerKind = exports2.HoverRequest = exports2.CompletionResolveRequest = exports2.CompletionRequest = exports2.CompletionTriggerKind = exports2.PublishDiagnosticsNotification = exports2.WatchKind = exports2.GlobPattern = exports2.RelativePattern = exports2.FileChangeType = exports2.DidChangeWatchedFilesNotification = exports2.WillSaveTextDocumentWaitUntilRequest = exports2.WillSaveTextDocumentNotification = exports2.TextDocumentSaveReason = exports2.DidSaveTextDocumentNotification = exports2.DidCloseTextDocumentNotification = exports2.DidChangeTextDocumentNotification = exports2.TextDocumentContentChangeEvent = exports2.DidOpenTextDocumentNotification = exports2.TextDocumentSyncKind = exports2.TelemetryEventNotification = exports2.LogMessageNotification = exports2.ShowMessageRequest = exports2.ShowMessageNotification = exports2.MessageType = exports2.DidChangeConfigurationNotification = exports2.ExitNotification = exports2.ShutdownRequest = exports2.InitializedNotification = exports2.InitializeErrorCodes = exports2.InitializeRequest = exports2.WorkDoneProgressOptions = exports2.TextDocumentRegistrationOptions = exports2.StaticRegistrationOptions = exports2.PositionEncodingKind = exports2.RegularExpressionEngineKind = exports2.FailureHandlingKind = exports2.ResourceOperationKind = exports2.UnregistrationRequest = exports2.RegistrationRequest = exports2.DocumentSelector = exports2.NotebookCellTextDocumentFilter = exports2.NotebookDocumentFilter = exports2.TextDocumentFilter = void 0;
     exports2.UniquenessLevel = exports2.WillDeleteFilesRequest = exports2.DidDeleteFilesNotification = exports2.WillRenameFilesRequest = exports2.DidRenameFilesNotification = exports2.WillCreateFilesRequest = exports2.DidCreateFilesNotification = exports2.FileOperationPatternKind = exports2.LinkedEditingRangeRequest = exports2.ShowDocumentRequest = exports2.SemanticTokensRegistrationType = exports2.SemanticTokensRefreshRequest = exports2.SemanticTokensRangeRequest = exports2.SemanticTokensDeltaRequest = exports2.SemanticTokensRequest = exports2.TokenFormat = exports2.CallHierarchyPrepareRequest = exports2.CallHierarchyOutgoingCallsRequest = exports2.CallHierarchyIncomingCallsRequest = exports2.WorkDoneProgressCancelNotification = exports2.WorkDoneProgressCreateRequest = exports2.WorkDoneProgress = exports2.SelectionRangeRequest = exports2.DeclarationRequest = exports2.FoldingRangeRefreshRequest = exports2.FoldingRangeRequest = exports2.ColorPresentationRequest = exports2.DocumentColorRequest = exports2.ConfigurationRequest = exports2.DidChangeWorkspaceFoldersNotification = exports2.WorkspaceFoldersRequest = exports2.TypeDefinitionRequest = exports2.ImplementationRequest = exports2.ApplyWorkspaceEditRequest = exports2.ExecuteCommandRequest = exports2.PrepareRenameRequest = exports2.RenameRequest = exports2.PrepareSupportDefaultBehavior = exports2.DocumentOnTypeFormattingRequest = exports2.DocumentRangesFormattingRequest = exports2.DocumentRangeFormattingRequest = exports2.DocumentFormattingRequest = exports2.DocumentLinkResolveRequest = exports2.DocumentLinkRequest = exports2.CodeLensRefreshRequest = exports2.CodeLensResolveRequest = exports2.CodeLensRequest = exports2.WorkspaceSymbolResolveRequest = exports2.WorkspaceSymbolRequest = exports2.CodeActionResolveRequest = void 0;
@@ -6576,7 +6567,7 @@ var require_connection2 = __commonJS({
 var require_api2 = __commonJS({
   "../../node_modules/vscode-languageserver-protocol/lib/common/api.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -6585,10 +6576,10 @@ var require_api2 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -6618,7 +6609,7 @@ var require_api2 = __commonJS({
 var require_protocol2 = __commonJS({
   "../../node_modules/@volar/language-server/protocol.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -6627,10 +6618,10 @@ var require_protocol2 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -9749,7 +9740,7 @@ var require_ril = __commonJS({
 var require_main2 = __commonJS({
   "../../node_modules/vscode-languageserver/node_modules/vscode-jsonrpc/lib/node/main.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -9758,10 +9749,10 @@ var require_main2 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -10444,7 +10435,7 @@ var require_main3 = __commonJS({
       })(WorkspaceEdit2 || (exports3.WorkspaceEdit = WorkspaceEdit2 = {}));
       var TextEditChangeImpl = (
         /** @class */
-        (function() {
+        function() {
           function TextEditChangeImpl2(edits, changeAnnotations) {
             this.edits = edits;
             this.changeAnnotations = changeAnnotations;
@@ -10518,11 +10509,11 @@ var require_main3 = __commonJS({
             }
           };
           return TextEditChangeImpl2;
-        })()
+        }()
       );
       var ChangeAnnotations = (
         /** @class */
-        (function() {
+        function() {
           function ChangeAnnotations2(annotations) {
             this._annotations = annotations === void 0 ? /* @__PURE__ */ Object.create(null) : annotations;
             this._counter = 0;
@@ -10561,11 +10552,11 @@ var require_main3 = __commonJS({
             return this._counter.toString();
           };
           return ChangeAnnotations2;
-        })()
+        }()
       );
       var WorkspaceChange = (
         /** @class */
-        (function() {
+        function() {
           function WorkspaceChange2(workspaceEdit) {
             var _this = this;
             this._textEditChanges = /* @__PURE__ */ Object.create(null);
@@ -10728,7 +10719,7 @@ var require_main3 = __commonJS({
             }
           };
           return WorkspaceChange2;
-        })()
+        }()
       );
       exports3.WorkspaceChange = WorkspaceChange;
       var TextDocumentIdentifier2;
@@ -11374,7 +11365,7 @@ var require_main3 = __commonJS({
       })(TextDocument3 || (exports3.TextDocument = TextDocument3 = {}));
       var FullTextDocument3 = (
         /** @class */
-        (function() {
+        function() {
           function FullTextDocument4(uri, languageId, version, content) {
             this._uri = uri;
             this._languageId = languageId;
@@ -11476,7 +11467,7 @@ var require_main3 = __commonJS({
             configurable: true
           });
           return FullTextDocument4;
-        })()
+        }()
       );
       var Is2;
       (function(Is3) {
@@ -12970,7 +12961,7 @@ var require_connection4 = __commonJS({
 var require_api4 = __commonJS({
   "../../node_modules/vscode-languageserver/node_modules/vscode-languageserver-protocol/lib/common/api.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -12979,10 +12970,10 @@ var require_api4 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -13012,7 +13003,7 @@ var require_api4 = __commonJS({
 var require_main4 = __commonJS({
   "../../node_modules/vscode-languageserver/node_modules/vscode-languageserver-protocol/lib/node/main.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -13021,10 +13012,10 @@ var require_main4 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -15257,7 +15248,7 @@ var require_inlineCompletion_proposed = __commonJS({
 var require_api5 = __commonJS({
   "../../node_modules/vscode-languageserver/lib/common/api.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -15266,10 +15257,10 @@ var require_api5 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -15304,7 +15295,7 @@ var require_api5 = __commonJS({
 var require_main5 = __commonJS({
   "../../node_modules/vscode-languageserver/lib/node/main.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -15313,10 +15304,10 @@ var require_main5 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -15559,7 +15550,7 @@ ${stack}`);
 var require_language_server = __commonJS({
   "../../node_modules/@volar/language-server/index.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -15568,10 +15559,10 @@ var require_language_server = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -15793,7 +15784,7 @@ var require_sourceMap = __commonJS({
 var require_source_map = __commonJS({
   "../../node_modules/@volar/source-map/index.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -15802,10 +15793,10 @@ var require_source_map = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -16056,7 +16047,7 @@ var require_utils = __commonJS({
 var require_language_core = __commonJS({
   "../../node_modules/@volar/language-core/index.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -16065,10 +16056,10 @@ var require_language_core = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -16304,14 +16295,14 @@ var require_language_core = __commonJS({
 // ../../node_modules/vscode-uri/lib/umd/index.js
 var require_umd = __commonJS({
   "../../node_modules/vscode-uri/lib/umd/index.js"(exports2, module2) {
-    !(function(t5, e2) {
+    !function(t5, e2) {
       if ("object" == typeof exports2 && "object" == typeof module2) module2.exports = e2();
       else if ("function" == typeof define && define.amd) define([], e2);
       else {
         var r2 = e2();
         for (var n2 in r2) ("object" == typeof exports2 ? exports2 : t5)[n2] = r2[n2];
       }
-    })(exports2, () => (() => {
+    }(exports2, () => (() => {
       "use strict";
       var t5 = { 70(t6, e3) {
         if (Object.defineProperty(e3, "__esModule", { value: true }), e3.isWindows = void 0, "object" == typeof process) e3.isWindows = "win32" === process.platform;
@@ -16342,9 +16333,9 @@ var require_umd = __commonJS({
           query;
           fragment;
           constructor(t7, e4, r4, n4, i3, o3 = false) {
-            "object" == typeof t7 ? (this.scheme = t7.scheme || h2, this.authority = t7.authority || h2, this.path = t7.path || h2, this.query = t7.query || h2, this.fragment = t7.fragment || h2) : (this.scheme = /* @__PURE__ */ (function(t8, e5) {
+            "object" == typeof t7 ? (this.scheme = t7.scheme || h2, this.authority = t7.authority || h2, this.path = t7.path || h2, this.query = t7.query || h2, this.fragment = t7.fragment || h2) : (this.scheme = /* @__PURE__ */ function(t8, e5) {
               return t8 || e5 ? t8 : "file";
-            })(t7, o3), this.authority = e4 || h2, this.path = (function(t8, e5) {
+            }(t7, o3), this.authority = e4 || h2, this.path = function(t8, e5) {
               switch (t8) {
                 case "https":
                 case "http":
@@ -16352,7 +16343,7 @@ var require_umd = __commonJS({
                   e5 ? e5[0] !== c2 && (e5 = c2 + e5) : e5 = c2;
               }
               return e5;
-            })(this.scheme, r4 || h2), this.query = n4 || h2, this.fragment = i3 || h2, a2(this, o3));
+            }(this.scheme, r4 || h2), this.query = n4 || h2, this.fragment = i3 || h2, a2(this, o3));
           }
           get fsPath() {
             return v2(this, false);
@@ -16494,7 +16485,7 @@ var require_umd = __commonJS({
         Object.defineProperty(e3, "__esModule", { value: true }), e3.Utils = void 0;
         const s2 = o2(r3(975)), a2 = s2.posix || s2, h2 = "/";
         var c2;
-        !(function(t7) {
+        !function(t7) {
           t7.joinPath = function(t8, ...e4) {
             return t8.with({ path: a2.join(t8.path, ...e4) });
           }, t7.resolvePath = function(t8, ...e4) {
@@ -16511,7 +16502,7 @@ var require_umd = __commonJS({
           }, t7.extname = function(t8) {
             return a2.extname(t8.path);
           };
-        })(c2 || (e3.Utils = c2 = {}));
+        }(c2 || (e3.Utils = c2 = {}));
       }, 975(t6) {
         function e3(t7) {
           if ("string" != typeof t7) throw new TypeError("Path must be a string. Received " + JSON.stringify(t7));
@@ -16633,10 +16624,10 @@ var require_umd = __commonJS({
           return -1 === r4 || -1 === i2 || 0 === s2 || 1 === s2 && r4 === i2 - 1 && r4 === n4 + 1 ? "" : t7.slice(r4, i2);
         }, format: function(t7) {
           if (null === t7 || "object" != typeof t7) throw new TypeError('The "pathObject" argument must be of type Object. Received type ' + typeof t7);
-          return (function(t8, e4) {
+          return function(t8, e4) {
             var r4 = e4.dir || e4.root, n4 = e4.base || (e4.name || "") + (e4.ext || "");
             return r4 ? r4 === e4.root ? r4 + n4 : r4 + "/" + n4 : n4;
-          })(0, t7);
+          }(0, t7);
         }, parse: function(t7) {
           e3(t7);
           var r4 = { root: "", dir: "", base: "", ext: "", name: "" };
@@ -17590,7 +17581,7 @@ var require_main6 = __commonJS({
       exports3.TextDocument = void 0;
       var FullTextDocument3 = (
         /** @class */
-        (function() {
+        function() {
           function FullTextDocument4(uri, languageId, version, content) {
             this._uri = uri;
             this._languageId = languageId;
@@ -17758,7 +17749,7 @@ var require_main6 = __commonJS({
             return candidate !== void 0 && candidate !== null && typeof candidate.text === "string" && candidate.range === void 0 && candidate.rangeLength === void 0;
           };
           return FullTextDocument4;
-        })()
+        }()
       );
       var TextDocument3;
       (function(TextDocument4) {
@@ -20775,7 +20766,7 @@ var require_languageService = __commonJS({
 var require_language_service = __commonJS({
   "../../node_modules/@volar/language-service/index.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -20784,10 +20775,10 @@ var require_language_service = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -20812,7 +20803,7 @@ var require_main7 = __commonJS({
       var e2 = { 46: (e3, t6) => {
         "use strict";
         Object.defineProperty(t6, "__esModule", { value: true }), t6.default = function(e4, t7, { signal: r3 } = {}) {
-          return new Promise(((o3, n3) => {
+          return new Promise((o3, n3) => {
             function s2() {
               null == r3 || r3.removeEventListener("abort", s2), e4.removeListener(t7, a2), e4.removeListener("error", u2);
             }
@@ -20823,7 +20814,7 @@ var require_main7 = __commonJS({
               s2(), n3(e5);
             }
             null == r3 || r3.addEventListener("abort", s2), e4.on(t7, a2), e4.on("error", u2);
-          }));
+          });
         };
       }, 54: function(e3, t6, r3) {
         "use strict";
@@ -20833,12 +20824,12 @@ var require_main7 = __commonJS({
         const n3 = r3(361), s2 = o3(r3(374)), a2 = o3(r3(304)), u2 = s2.default("agent-base");
         function i2() {
           const { stack: e4 } = new Error();
-          return "string" == typeof e4 && e4.split("\n").some(((e5) => -1 !== e5.indexOf("(https.js:") || -1 !== e5.indexOf("node:https:")));
+          return "string" == typeof e4 && e4.split("\n").some((e5) => -1 !== e5.indexOf("(https.js:") || -1 !== e5.indexOf("node:https:"));
         }
         function c2(e4, t7) {
           return new c2.Agent(e4, t7);
         }
-        !(function(e4) {
+        !function(e4) {
           class t7 extends n3.EventEmitter {
             constructor(e5, t8) {
               super();
@@ -20876,9 +20867,9 @@ var require_main7 = __commonJS({
                 if (o4) return;
                 if (null != n4 && (clearTimeout(n4), n4 = null), s4 = t9, Boolean(s4) && "function" == typeof s4.addRequest) return u2("Callback returned another Agent instance %o", t9.constructor.name), void t9.addRequest(e5, r4);
                 var s4;
-                if (t9) return t9.once("free", (() => {
+                if (t9) return t9.once("free", () => {
                   this.freeSocket(t9, r4);
-                })), void e5.onSocket(t9);
+                }), void e5.onSocket(t9);
                 const a3 = new Error(`no Duplex stream was returned to agent-base for \`${e5.method} ${e5.path}\``);
                 c3(a3);
               };
@@ -20899,22 +20890,22 @@ var require_main7 = __commonJS({
             }
           }
           e4.Agent = t7, e4.prototype = e4.Agent.prototype;
-        })(c2 || (c2 = {})), e3.exports = c2;
+        }(c2 || (c2 = {})), e3.exports = c2;
       }, 304: (e3, t6) => {
         "use strict";
         Object.defineProperty(t6, "__esModule", { value: true }), t6.default = function(e4) {
           return function(t7, r3) {
-            return new Promise(((o3, n3) => {
-              e4.call(this, t7, r3, ((e5, t8) => {
+            return new Promise((o3, n3) => {
+              e4.call(this, t7, r3, (e5, t8) => {
                 e5 ? n3(e5) : o3(t8);
-              }));
-            }));
+              });
+            });
           };
         };
       }, 370: function(e3, t6, r3) {
         "use strict";
         var o3 = this && this.__awaiter || function(e4, t7, r4, o4) {
-          return new (r4 || (r4 = Promise))((function(n4, s3) {
+          return new (r4 || (r4 = Promise))(function(n4, s3) {
             function a3(e5) {
               try {
                 i3(o4.next(e5));
@@ -20931,12 +20922,12 @@ var require_main7 = __commonJS({
             }
             function i3(e5) {
               var t8;
-              e5.done ? n4(e5.value) : (t8 = e5.value, t8 instanceof r4 ? t8 : new r4((function(e6) {
+              e5.done ? n4(e5.value) : (t8 = e5.value, t8 instanceof r4 ? t8 : new r4(function(e6) {
                 e6(t8);
-              }))).then(a3, u3);
+              })).then(a3, u3);
             }
             i3((o4 = o4.apply(e4, t7 || [])).next());
-          }));
+          });
         }, n3 = this && this.__importDefault || function(e4) {
           return e4 && e4.__esModule ? e4 : { default: e4 };
         };
@@ -20952,7 +20943,7 @@ var require_main7 = __commonJS({
             this.secureProxy = t7.secureProxy || "string" == typeof (o4 = r4.protocol) && /^https:?$/i.test(o4), r4.host = r4.hostname || r4.host, "string" == typeof r4.port && (r4.port = parseInt(r4.port, 10)), !r4.port && r4.host && (r4.port = this.secureProxy ? 443 : 80), r4.host && r4.path && (delete r4.path, delete r4.pathname), this.proxy = r4;
           }
           callback(e4, t7) {
-            return o3(this, void 0, void 0, (function* () {
+            return o3(this, void 0, void 0, function* () {
               const { proxy: r4, secureProxy: o4 } = this, n4 = u2.default.parse(e4.path);
               let i3;
               if (n4.protocol || (n4.protocol = "http:"), n4.hostname || (n4.hostname = t7.hostname || t7.host || null), null == n4.port && (t7.port, 1) && (n4.port = String(t7.port)), "80" === n4.port && (n4.port = ""), e4.path = u2.default.format(n4), r4.auth && e4.setHeader("Proxy-Authorization", `Basic ${Buffer.from(r4.auth).toString("base64")}`), o4 ? (d2("Creating `tls.Socket`: %o", r4), i3 = a2.default.connect(r4)) : (d2("Creating `net.Socket`: %o", r4), i3 = s2.default.connect(r4)), e4._header) {
@@ -20960,7 +20951,7 @@ var require_main7 = __commonJS({
                 d2("Regenerating stored HTTP header string for request"), e4._header = null, e4._implicitHeader(), e4.output && e4.output.length > 0 ? (d2("Patching connection write() output buffer with updated header"), t8 = e4.output[0], r5 = t8.indexOf("\r\n\r\n") + 4, e4.output[0] = e4._header + t8.substring(r5), d2("Output buffer: %o", e4.output)) : e4.outputData && e4.outputData.length > 0 && (d2("Patching connection write() output buffer with updated header"), t8 = e4.outputData[0].data, r5 = t8.indexOf("\r\n\r\n") + 4, e4.outputData[0].data = e4._header + t8.substring(r5), d2("Output buffer: %o", e4.outputData[0].data));
               }
               return yield (0, c2.default)(i3, "connect"), i3;
-            }));
+            });
           }
         }
         t6.default = f2;
@@ -20972,13 +20963,13 @@ var require_main7 = __commonJS({
         function n3(e4) {
           return new o3.default(e4);
         }
-        !(function(e4) {
+        !function(e4) {
           e4.HttpProxyAgent = o3.default, e4.prototype = o3.default.prototype;
-        })(n3 || (n3 = {})), e3.exports = n3;
+        }(n3 || (n3 = {})), e3.exports = n3;
       }, 146: function(e3, t6, r3) {
         "use strict";
         var o3 = this && this.__awaiter || function(e4, t7, r4, o4) {
-          return new (r4 || (r4 = Promise))((function(n4, s3) {
+          return new (r4 || (r4 = Promise))(function(n4, s3) {
             function a3(e5) {
               try {
                 i3(o4.next(e5));
@@ -20995,12 +20986,12 @@ var require_main7 = __commonJS({
             }
             function i3(e5) {
               var t8;
-              e5.done ? n4(e5.value) : (t8 = e5.value, t8 instanceof r4 ? t8 : new r4((function(e6) {
+              e5.done ? n4(e5.value) : (t8 = e5.value, t8 instanceof r4 ? t8 : new r4(function(e6) {
                 e6(t8);
-              }))).then(a3, u3);
+              })).then(a3, u3);
             }
             i3((o4 = o4.apply(e4, t7 || [])).next());
-          }));
+          });
         }, n3 = this && this.__importDefault || function(e4) {
           return e4 && e4.__esModule ? e4 : { default: e4 };
         };
@@ -21016,7 +21007,7 @@ var require_main7 = __commonJS({
             this.secureProxy = t7.secureProxy || "string" == typeof (o4 = r4.protocol) && /^https:?$/i.test(o4), r4.host = r4.hostname || r4.host, "string" == typeof r4.port && (r4.port = parseInt(r4.port, 10)), !r4.port && r4.host && (r4.port = this.secureProxy ? 443 : 80), this.secureProxy && !("ALPNProtocols" in r4) && (r4.ALPNProtocols = ["http 1.1"]), r4.host && r4.path && (delete r4.path, delete r4.pathname), this.proxy = r4;
           }
           callback(e4, t7) {
-            return o3(this, void 0, void 0, (function* () {
+            return o3(this, void 0, void 0, function* () {
               const { proxy: r4, secureProxy: o4 } = this;
               let n4;
               o4 ? (f2("Creating `tls.Socket`: %o", r4), n4 = a2.default.connect(r4)) : (f2("Creating `net.Socket`: %o", r4), n4 = s2.default.connect(r4));
@@ -21038,21 +21029,21 @@ var require_main7 = __commonJS({
                 if (e4.once("socket", h2), t7.secureEndpoint) {
                   f2("Upgrading socket connection to TLS");
                   const e5 = t7.servername || t7.host;
-                  return a2.default.connect(Object.assign(Object.assign({}, (function(e6, ...t8) {
+                  return a2.default.connect(Object.assign(Object.assign({}, function(e6, ...t8) {
                     const r5 = {};
                     let o5;
                     for (o5 in e6) t8.includes(o5) || (r5[o5] = e6[o5]);
                     return r5;
-                  })(t7, "host", "hostname", "path", "port")), { socket: n4, servername: e5 }));
+                  }(t7, "host", "hostname", "path", "port")), { socket: n4, servername: e5 }));
                 }
                 return n4;
               }
               n4.destroy();
               const b2 = new s2.default.Socket({ writable: false });
-              return b2.readable = true, e4.once("socket", ((e5) => {
+              return b2.readable = true, e4.once("socket", (e5) => {
                 f2("replaying proxy buffer for failed request"), i2.default(e5.listenerCount("data") > 0), e5.push(y2), e5.push(null);
-              })), b2;
-            }));
+              }), b2;
+            });
           }
         }
         function h2(e4) {
@@ -21067,9 +21058,9 @@ var require_main7 = __commonJS({
         function n3(e4) {
           return new o3.default(e4);
         }
-        !(function(e4) {
+        !function(e4) {
           e4.HttpsProxyAgent = o3.default, e4.prototype = o3.default.prototype;
-        })(n3 || (n3 = {})), e3.exports = n3;
+        }(n3 || (n3 = {})), e3.exports = n3;
       }, 829: function(e3, t6, r3) {
         "use strict";
         var o3 = this && this.__importDefault || function(e4) {
@@ -21078,18 +21069,18 @@ var require_main7 = __commonJS({
         Object.defineProperty(t6, "__esModule", { value: true });
         const n3 = o3(r3(374)).default("https-proxy-agent:parse-proxy-response");
         t6.default = function(e4) {
-          return new Promise(((t7, r4) => {
+          return new Promise((t7, r4) => {
             let o4 = 0;
             const s2 = [];
             function a2() {
               const r5 = e4.read();
-              r5 ? (function(e5) {
+              r5 ? function(e5) {
                 s2.push(e5), o4 += e5.length;
                 const r6 = Buffer.concat(s2, o4);
                 if (-1 === r6.indexOf("\r\n\r\n")) return n3("have not received end of HTTP headers yet..."), void a2();
                 const u3 = r6.toString("ascii", 0, r6.indexOf("\r\n")), i3 = +u3.split(" ")[1];
                 n3("got proxy server response: %o", u3), t7({ statusCode: i3, buffered: r6 });
-              })(r5) : e4.once("readable", a2);
+              }(r5) : e4.once("readable", a2);
             }
             function u2(e5) {
               n3("onclose had error %o", e5);
@@ -21097,10 +21088,10 @@ var require_main7 = __commonJS({
             function i2() {
               n3("onend");
             }
-            e4.on("error", (function t8(o5) {
+            e4.on("error", function t8(o5) {
               e4.removeListener("end", i2), e4.removeListener("error", t8), e4.removeListener("close", u2), e4.removeListener("readable", a2), n3("onerror %o", o5), r4(o5);
-            })), e4.on("close", u2), e4.on("end", i2), a2();
-          }));
+            }), e4.on("close", u2), e4.on("end", i2), a2();
+          });
         };
       }, 539: function(e3, t6, r3) {
         "use strict";
@@ -21131,42 +21122,42 @@ var require_main7 = __commonJS({
         var h2 = c2.loadMessageBundle(), g2 = void 0, v2 = true;
         function m2(e4) {
           var t7;
-          return new Promise((function(r4, o4) {
+          return new Promise(function(r4, o4) {
             var n4 = (0, i2.parse)(e4.url), s3 = { hostname: n4.hostname, agent: !!e4.agent && e4.agent, port: n4.port ? parseInt(n4.port) : "https:" === n4.protocol ? 443 : 80, path: n4.path, method: e4.type || "GET", headers: e4.headers, rejectUnauthorized: "boolean" != typeof e4.strictSSL || e4.strictSSL };
             e4.user && e4.password && (s3.auth = e4.user + ":" + e4.password);
             var c3 = function(o5) {
               if (o5.statusCode >= 300 && o5.statusCode < 400 && e4.followRedirects && e4.followRedirects > 0 && o5.headers.location) {
                 var s4 = o5.headers.location;
-                s4.startsWith("/") && (s4 = (0, i2.format)({ protocol: n4.protocol, hostname: n4.hostname, port: n4.port, pathname: s4 })), r4(m2((function(e5) {
+                s4.startsWith("/") && (s4 = (0, i2.format)({ protocol: n4.protocol, hostname: n4.hostname, port: n4.port, pathname: s4 })), r4(m2(function(e5) {
                   for (var t8 = [], r5 = 1; r5 < arguments.length; r5++) t8[r5 - 1] = arguments[r5];
-                  return t8.forEach((function(t9) {
-                    return Object.keys(t9).forEach((function(r6) {
+                  return t8.forEach(function(t9) {
+                    return Object.keys(t9).forEach(function(r6) {
                       return e5[r6] = t9[r6];
-                    }));
-                  })), e5;
-                })({}, e4, { url: s4, followRedirects: e4.followRedirects - 1 })));
+                    });
+                  }), e5;
+                }({}, e4, { url: s4, followRedirects: e4.followRedirects - 1 })));
               } else r4({ req: t7, res: o5 });
             };
-            (t7 = "https:" === n4.protocol ? u2.request(s3, c3) : a2.request(s3, c3)).on("error", o4), e4.timeout && t7.setTimeout(e4.timeout), e4.data && t7.write(e4.data), t7.end(), e4.token && (e4.token.isCancellationRequested && t7.destroy(new y2()), e4.token.onCancellationRequested((function() {
+            (t7 = "https:" === n4.protocol ? u2.request(s3, c3) : a2.request(s3, c3)).on("error", o4), e4.timeout && t7.setTimeout(e4.timeout), e4.data && t7.write(e4.data), t7.end(), e4.token && (e4.token.isCancellationRequested && t7.destroy(new y2()), e4.token.onCancellationRequested(function() {
               t7.destroy(new y2());
-            })));
-          }));
+            }));
+          });
         }
         t6.configure = function(e4, t7) {
           g2 = e4, v2 = t7;
         }, t6.xhr = function(e4) {
-          return "boolean" != typeof (e4 = s2({}, e4)).strictSSL && (e4.strictSSL = v2), e4.agent || (e4.agent = (function(e5, t7) {
+          return "boolean" != typeof (e4 = s2({}, e4)).strictSSL && (e4.strictSSL = v2), e4.agent || (e4.agent = function(e5, t7) {
             void 0 === t7 && (t7 = {});
-            var r4 = (0, i2.parse)(e5), o4 = t7.proxyUrl || (function(e6) {
+            var r4 = (0, i2.parse)(e5), o4 = t7.proxyUrl || function(e6) {
               return "http:" === e6.protocol ? process.env.HTTP_PROXY || process.env.http_proxy || null : "https:" === e6.protocol && (process.env.HTTPS_PROXY || process.env.https_proxy || process.env.HTTP_PROXY || process.env.http_proxy) || null;
-            })(r4);
+            }(r4);
             if (!o4) return null;
             var n4 = (0, i2.parse)(o4);
             if (!/^https?:$/.test(n4.protocol)) return null;
             var s3 = { host: n4.hostname, port: Number(n4.port), auth: n4.auth, rejectUnauthorized: "boolean" != typeof t7.strictSSL || t7.strictSSL, protocol: n4.protocol };
             return "http:" === r4.protocol ? d2(s3) : f2(s3);
-          })(e4.url, { proxyUrl: g2, strictSSL: v2 })), "number" != typeof e4.followRedirects && (e4.followRedirects = 5), m2(e4).then((function(r4) {
-            return new Promise((function(o4, n4) {
+          }(e4.url, { proxyUrl: g2, strictSSL: v2 })), "number" != typeof e4.followRedirects && (e4.followRedirects = 5), m2(e4).then(function(r4) {
+            return new Promise(function(o4, n4) {
               var s3, a3, u3 = r4.res, c3 = u3, d3 = false, f3 = u3.headers && u3.headers["content-encoding"];
               if (f3 && (s3 = e4.type, a3 = r4.res.statusCode, !("HEAD" === s3 || a3 >= 100 && a3 < 200 || 204 === a3 || 304 === a3))) {
                 var p3 = { flush: l2.constants.Z_SYNC_FLUSH, finishFlush: l2.constants.Z_SYNC_FLUSH };
@@ -21179,9 +21170,9 @@ var require_main7 = __commonJS({
                 }
               }
               var m3 = [];
-              c3.on("data", (function(e5) {
+              c3.on("data", function(e5) {
                 return m3.push(e5);
-              })), c3.on("end", (function() {
+              }), c3.on("end", function() {
                 if (!d3) {
                   if (d3 = true, e4.followRedirects > 0 && (u3.statusCode >= 300 && u3.statusCode <= 303 || 307 === u3.statusCode)) {
                     var r5 = u3.headers.location;
@@ -21197,17 +21188,17 @@ var require_main7 = __commonJS({
                   var c4 = Buffer.concat(m3), l3 = { responseText: c4.toString(), body: c4, status: u3.statusCode, headers: u3.headers || {} };
                   u3.statusCode >= 200 && u3.statusCode < 300 || 1223 === u3.statusCode ? o4(l3) : n4(l3);
                 }
-              })), c3.on("error", (function(t7) {
+              }), c3.on("error", function(t7) {
                 var r5;
                 r5 = y2.is(t7) ? t7 : { responseText: h2("error", "Unable to access {0}. Error: {1}", e4.url, t7.message), body: Buffer.concat(m3), status: 500, headers: {} }, d3 = true, n4(r5);
-              })), e4.token && (e4.token.isCancellationRequested && c3.destroy(new y2()), e4.token.onCancellationRequested((function() {
+              }), e4.token && (e4.token.isCancellationRequested && c3.destroy(new y2()), e4.token.onCancellationRequested(function() {
                 c3.destroy(new y2());
-              })));
-            }));
-          }), (function(t7) {
+              }));
+            });
+          }, function(t7) {
             var r4;
             return r4 = y2.is(t7) ? t7 : { responseText: e4.agent ? h2("error.cannot.connect.proxy", "Unable to connect to {0} through a proxy. Error: {1}", e4.url, t7.message) : h2("error.cannot.connect", "Unable to connect to {0}. Error: {1}", e4.url, t7.message), body: Buffer.concat([]), status: 404, headers: {} }, Promise.reject(r4);
-          }));
+          });
         }, t6.getErrorStatusDescription = function(e4) {
           if (!(e4 < 400)) switch (e4) {
             case 400:
@@ -21252,7 +21243,7 @@ var require_main7 = __commonJS({
               return h2("status.416", "HTTP status code {0}", e4);
           }
         };
-        var y2 = (function(e4) {
+        var y2 = function(e4) {
           function t7() {
             var r4 = e4.call(this, "The user aborted a request") || this;
             return r4.name = "AbortError", Object.setPrototypeOf(r4, t7.prototype), r4;
@@ -21260,7 +21251,7 @@ var require_main7 = __commonJS({
           return n3(t7, e4), t7.is = function(e5) {
             return e5 instanceof t7;
           }, t7;
-        })(Error);
+        }(Error);
       }, 800: (e3, t6, r3) => {
         "use strict";
         Object.defineProperty(t6, "__esModule", { value: true }), t6.config = t6.loadMessageBundle = t6.localize = t6.format = t6.setPseudo = t6.isPseudo = t6.isDefined = t6.BundleFormat = t6.MessageFormat = void 0;
@@ -21269,17 +21260,17 @@ var require_main7 = __commonJS({
           return void 0 !== e4;
         }
         function i2(e4, r4) {
-          return t6.isPseudo && (e4 = "\uFF3B" + e4.replace(/[aouei]/g, "$&$&") + "\uFF3D"), 0 === r4.length ? e4 : e4.replace(/\{(\d+)\}/g, (function(e5, t7) {
+          return t6.isPseudo && (e4 = "\uFF3B" + e4.replace(/[aouei]/g, "$&$&") + "\uFF3D"), 0 === r4.length ? e4 : e4.replace(/\{(\d+)\}/g, function(e5, t7) {
             var o4 = t7[0], n4 = r4[o4], s3 = e5;
             return "string" == typeof n4 ? s3 = n4 : "number" != typeof n4 && "boolean" != typeof n4 && null != n4 || (s3 = String(n4)), s3;
-          }));
+          });
         }
-        (s2 = t6.MessageFormat || (t6.MessageFormat = {})).file = "file", s2.bundle = "bundle", s2.both = "both", (n3 = t6.BundleFormat || (t6.BundleFormat = {})).standalone = "standalone", n3.languagePack = "languagePack", (function(e4) {
+        (s2 = t6.MessageFormat || (t6.MessageFormat = {})).file = "file", s2.bundle = "bundle", s2.both = "both", (n3 = t6.BundleFormat || (t6.BundleFormat = {})).standalone = "standalone", n3.languagePack = "languagePack", function(e4) {
           e4.is = function(e5) {
             var t7 = e5;
             return t7 && u2(t7.key) && u2(t7.comment);
           };
-        })(o3 || (o3 = {})), t6.isDefined = u2, t6.isPseudo = false, t6.setPseudo = function(e4) {
+        }(o3 || (o3 = {})), t6.isDefined = u2, t6.isPseudo = false, t6.setPseudo = function(e4) {
           t6.isPseudo = e4;
         }, t6.format = i2, t6.localize = function(e4, t7) {
           for (var r4 = [], o4 = 2; o4 < arguments.length; o4++) r4[o4 - 2] = arguments[o4];
@@ -21296,12 +21287,12 @@ var require_main7 = __commonJS({
           if (void 0 === r3) throw new Error("No runtime abstraction layer installed");
           return r3;
         }
-        Object.defineProperty(t6, "__esModule", { value: true }), (function(e4) {
+        Object.defineProperty(t6, "__esModule", { value: true }), function(e4) {
           e4.install = function(e5) {
             if (void 0 === e5) throw new Error("No runtime abstraction layer provided");
             r3 = e5;
           };
-        })(o3 || (o3 = {})), t6.default = o3;
+        }(o3 || (o3 = {})), t6.default = o3;
       }, 472: (e3, t6, r3) => {
         "use strict";
         Object.defineProperty(t6, "__esModule", { value: true }), t6.config = t6.loadMessageBundle = t6.BundleFormat = t6.MessageFormat = void 0;
@@ -21332,14 +21323,14 @@ var require_main7 = __commonJS({
         }
         function v2(e4) {
           try {
-            return (function(e5) {
+            return function(e5) {
               var t7 = p2(o3.join(e5, "nls.metadata.json")), r4 = /* @__PURE__ */ Object.create(null);
               for (var n4 in t7) {
                 var s3 = t7[n4];
                 r4[n4] = s3.messages;
               }
               return r4;
-            })(e4);
+            }(e4);
           } catch (e5) {
             return void console.log("Generating default bundle from meta data failed.", e5);
           }
@@ -21347,21 +21338,21 @@ var require_main7 = __commonJS({
         function m2(e4, t7) {
           var r4;
           if (true === c2.languagePackSupport && void 0 !== c2.cacheRoot && void 0 !== c2.languagePackId && void 0 !== c2.translationsConfigFile && void 0 !== c2.translationsConfig) try {
-            r4 = (function(e5, t8) {
+            r4 = function(e5, t8) {
               var r5, s4, a3, u3 = o3.join(c2.cacheRoot, "".concat(e5.id, "-").concat(e5.hash, ".json")), i3 = false, l3 = false;
               try {
-                return r5 = JSON.parse(n3.readFileSync(u3, { encoding: "utf8", flag: "r" })), s4 = u3, a3 = /* @__PURE__ */ new Date(), n3.utimes(s4, a3, a3, (function() {
-                })), r5;
+                return r5 = JSON.parse(n3.readFileSync(u3, { encoding: "utf8", flag: "r" })), s4 = u3, a3 = /* @__PURE__ */ new Date(), n3.utimes(s4, a3, a3, function() {
+                }), r5;
               } catch (e6) {
                 if ("ENOENT" === e6.code) l3 = true;
                 else {
                   if (!(e6 instanceof SyntaxError)) throw e6;
-                  console.log("Syntax error parsing message bundle: ".concat(e6.message, ".")), n3.unlink(u3, (function(e7) {
+                  console.log("Syntax error parsing message bundle: ".concat(e6.message, ".")), n3.unlink(u3, function(e7) {
                     e7 && console.error("Deleting corrupted bundle ".concat(u3, " failed."));
-                  })), i3 = true;
+                  }), i3 = true;
                 }
               }
-              if (r5 = (function(e6, t9) {
+              if (r5 = function(e6, t9) {
                 var r6 = c2.translationsConfig[e6.id];
                 if (r6) {
                   var n4 = p2(r6).contents, s5 = p2(o3.join(t9, "nls.metadata.json")), a4 = /* @__PURE__ */ Object.create(null);
@@ -21377,7 +21368,7 @@ var require_main7 = __commonJS({
                   }
                   return a4;
                 }
-              })(e5, t8), !r5 || i3) return r5;
+              }(e5, t8), !r5 || i3) return r5;
               if (l3) try {
                 n3.writeFileSync(u3, JSON.stringify(r5), { encoding: "utf8", flag: "wx" });
               } catch (e6) {
@@ -21385,13 +21376,13 @@ var require_main7 = __commonJS({
                 throw e6;
               }
               return r5;
-            })(e4, t7);
+            }(e4, t7);
           } catch (e5) {
             console.log("Load or create bundle failed ", e5);
           }
           if (!r4) {
             if (c2.languagePackSupport) return v2(t7);
-            var s3 = (function(e5) {
+            var s3 = function(e5) {
               for (var t8 = c2.language; t8; ) {
                 var r5 = o3.join(e5, "nls.bundle.".concat(t8, ".json"));
                 if (n3.existsSync(r5)) return r5;
@@ -21399,7 +21390,7 @@ var require_main7 = __commonJS({
                 t8 = s4 > 0 ? t8.substring(0, s4) : void 0;
               }
               if (void 0 === t8 && (r5 = o3.join(e5, "nls.bundle.json"), n3.existsSync(r5))) return r5;
-            })(t7);
+            }(t7);
             if (s3) try {
               return p2(s3);
             } catch (e5) {
@@ -21413,7 +21404,7 @@ var require_main7 = __commonJS({
           if (!e4) return a2.localize;
           var t7 = o3.extname(e4);
           if (t7 && (e4 = e4.substr(0, e4.length - t7.length)), c2.messageFormat === a2.MessageFormat.both || c2.messageFormat === a2.MessageFormat.bundle) {
-            var r4 = (function(e5) {
+            var r4 = function(e5) {
               for (var t8, r5 = o3.dirname(e5); t8 = o3.join(r5, "nls.metadata.header.json"), !n3.existsSync(t8); ) {
                 var s4 = o3.dirname(r5);
                 if (s4 === r5) {
@@ -21423,7 +21414,7 @@ var require_main7 = __commonJS({
                 r5 = s4;
               }
               return t8;
-            })(e4);
+            }(e4);
             if (r4) {
               var s3 = o3.dirname(r4), u3 = i2[s3];
               if (void 0 === u3) try {
@@ -21446,7 +21437,7 @@ var require_main7 = __commonJS({
             }
           }
           if (c2.messageFormat === a2.MessageFormat.both || c2.messageFormat === a2.MessageFormat.file) try {
-            var y3 = p2((function(e5) {
+            var y3 = p2(function(e5) {
               var t8;
               if (c2.cacheLanguageResolution && t8) ;
               else {
@@ -21463,7 +21454,7 @@ var require_main7 = __commonJS({
                 c2.cacheLanguageResolution;
               }
               return e5 + t8;
-            })(e4));
+            }(e4));
             return Array.isArray(y3) ? h2(y3) : (0, a2.isDefined)(y3.messages) && (0, a2.isDefined)(y3.keys) ? h2(y3.messages) : (console.error("String bundle '".concat(e4, "' uses an unsupported format.")), function() {
               return "File bundle has unsupported format. See console for details";
             });
@@ -21477,34 +21468,34 @@ var require_main7 = __commonJS({
         function b2(e4) {
           return e4 && (f2(e4.locale) && (c2.locale = e4.locale.toLowerCase(), c2.language = c2.locale, i2 = /* @__PURE__ */ Object.create(null)), void 0 !== e4.messageFormat && (c2.messageFormat = e4.messageFormat), e4.bundleFormat === a2.BundleFormat.standalone && true === c2.languagePackSupport && (c2.languagePackSupport = false)), (0, a2.setPseudo)("pseudo" === c2.locale), y2;
         }
-        !(function() {
+        !function() {
           if (c2 = { locale: void 0, language: void 0, languagePackSupport: false, cacheLanguageResolution: true, messageFormat: a2.MessageFormat.bundle }, f2(process.env.VSCODE_NLS_CONFIG)) try {
             var e4 = JSON.parse(process.env.VSCODE_NLS_CONFIG), t7 = void 0;
             if (e4.availableLanguages) {
               var r4 = e4.availableLanguages["*"];
               f2(r4) && (t7 = r4);
             }
-            if (f2(e4.locale) && (c2.locale = e4.locale.toLowerCase()), void 0 === t7 ? c2.language = c2.locale : "en" !== t7 && (c2.language = t7), /* @__PURE__ */ (function(e5) {
+            if (f2(e4.locale) && (c2.locale = e4.locale.toLowerCase()), void 0 === t7 ? c2.language = c2.locale : "en" !== t7 && (c2.language = t7), /* @__PURE__ */ function(e5) {
               return true === e5 || false === e5;
-            })(e4._languagePackSupport) && (c2.languagePackSupport = e4._languagePackSupport), f2(e4._cacheRoot) && (c2.cacheRoot = e4._cacheRoot), f2(e4._languagePackId) && (c2.languagePackId = e4._languagePackId), f2(e4._translationsConfigFile)) {
+            }(e4._languagePackSupport) && (c2.languagePackSupport = e4._languagePackSupport), f2(e4._cacheRoot) && (c2.cacheRoot = e4._cacheRoot), f2(e4._languagePackId) && (c2.languagePackId = e4._languagePackId), f2(e4._translationsConfigFile)) {
               c2.translationsConfigFile = e4._translationsConfigFile;
               try {
                 c2.translationsConfig = p2(c2.translationsConfigFile);
               } catch (t8) {
                 if (e4._corruptedFile) {
                   var s3 = o3.dirname(e4._corruptedFile);
-                  n3.exists(s3, (function(t9) {
-                    t9 && n3.writeFile(e4._corruptedFile, "corrupted", "utf8", (function(e5) {
+                  n3.exists(s3, function(t9) {
+                    t9 && n3.writeFile(e4._corruptedFile, "corrupted", "utf8", function(e5) {
                       console.error(e5);
-                    }));
-                  }));
+                    });
+                  });
                 }
               }
             }
           } catch (e5) {
           }
           (0, a2.setPseudo)("pseudo" === c2.locale), i2 = /* @__PURE__ */ Object.create(null);
-        })(), t6.loadMessageBundle = y2, t6.config = b2, s2.default.install(Object.freeze({ loadMessageBundle: y2, config: b2 }));
+        }(), t6.loadMessageBundle = y2, t6.config = b2, s2.default.install(Object.freeze({ loadMessageBundle: y2, config: b2 }));
       }, 374: (e3, t6) => {
         function r3() {
         }
@@ -21541,12 +21532,12 @@ var require_main7 = __commonJS({
       }, 796: (e3) => {
         "use strict";
         e3.exports = require("zlib");
-      } }, t5 = {}, r2 = (function r3(o3) {
+      } }, t5 = {}, r2 = function r3(o3) {
         var n3 = t5[o3];
         if (void 0 !== n3) return n3.exports;
         var s2 = t5[o3] = { exports: {} };
         return e2[o3].call(s2.exports, s2, s2.exports, r3), s2.exports;
-      })(539), o2 = exports2;
+      }(539), o2 = exports2;
       for (var n2 in r2) o2[n2] = r2[n2];
       r2.__esModule && Object.defineProperty(o2, "__esModule", { value: true });
     })();
@@ -26825,7 +26816,7 @@ var require_createSys = __commonJS({
             files: [...dir.files.values()].filter((file) => file.stat?.type === 1).map((file) => file.name),
             directories: [...dir.dirs.values()].filter((dir2) => dir2.exists).map((dir2) => dir2.name)
           };
-        }, sys?.realpath ? ((path7) => sys.realpath(path7)) : ((path7) => path7));
+        }, sys?.realpath ? (path7) => sys.realpath(path7) : (path7) => path7);
         return [...new Set(matches)];
       }
       function readFileWorker(fileName, encoding, dir) {
@@ -26991,7 +26982,7 @@ var require_createSys = __commonJS({
 var require_typescript = __commonJS({
   "../../node_modules/@volar/typescript/index.js"(exports2) {
     "use strict";
-    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding2 = exports2 && exports2.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -27000,10 +26991,10 @@ var require_typescript = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar2 = exports2 && exports2.__exportStar || function(m2, exports3) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports3, p2)) __createBinding2(exports3, m2, p2);
     };
@@ -27563,7 +27554,7 @@ var require_typescriptProject = __commonJS({
 var require_node5 = __commonJS({
   "../../node_modules/@volar/language-server/node.js"(exports, module) {
     "use strict";
-    var __createBinding = exports && exports.__createBinding || (Object.create ? (function(o2, m2, k, k2) {
+    var __createBinding = exports && exports.__createBinding || (Object.create ? function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       var desc = Object.getOwnPropertyDescriptor(m2, k);
       if (!desc || ("get" in desc ? !m2.__esModule : desc.writable || desc.configurable)) {
@@ -27572,10 +27563,10 @@ var require_node5 = __commonJS({
         } };
       }
       Object.defineProperty(o2, k2, desc);
-    }) : (function(o2, m2, k, k2) {
+    } : function(o2, m2, k, k2) {
       if (k2 === void 0) k2 = k;
       o2[k2] = m2[k];
-    }));
+    });
     var __exportStar = exports && exports.__exportStar || function(m2, exports2) {
       for (var p2 in m2) if (p2 !== "default" && !Object.prototype.hasOwnProperty.call(exports2, p2)) __createBinding(exports2, m2, p2);
     };
@@ -101374,9 +101365,9 @@ ${lanes.join("\n")}
                 const elem = getElaborationElementForJsxChild(child, childrenNameType, getInvalidTextualChildDiagnostic);
                 if (elem) {
                   result = elaborateElementwise(
-                    (function* () {
+                    function* () {
                       yield elem;
-                    })(),
+                    }(),
                     source,
                     target2,
                     relation,
@@ -207308,7 +207299,7 @@ ${newComment.split("\n").map((c2) => ` * ${c2}`).join("\n")}
                   return !!(symbol2.flags & 1920) && !((_a2 = symbol2.declarations) == null ? void 0 : _a2.every((d2) => d2.parent === node.parent));
                 } : isRhsOfImportDeclaration ? (
                   // Any kind is allowed when dotting off namespace in internal import equals declaration
-                  ((symbol2) => isValidTypeAccess(symbol2) || isValidValueAccess(symbol2))
+                  (symbol2) => isValidTypeAccess(symbol2) || isValidValueAccess(symbol2)
                 ) : isTypeLocation || insideJsDocTagTypeExpression ? isValidTypeAccess : isValidValueAccess;
                 for (const exportedSymbol of exportedSymbols) {
                   if (isValidAccess(exportedSymbol)) {
@@ -244222,7 +244213,7 @@ var init_beautify_css = __esm({
         ,
         /* 2 */
         /***/
-        (function(module2) {
+        function(module2) {
           function OutputLine(parent) {
             this.__parent = parent;
             this.__character_count = 0;
@@ -244539,13 +244530,13 @@ var init_beautify_css = __esm({
             }
           };
           module2.exports.Output = Output;
-        }),
+        },
         ,
         ,
         ,
         /* 6 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Options(options, merge_child_field) {
             this.raw_options = _mergeOpts(options, merge_child_field);
             this.disabled = this._get_boolean("disabled");
@@ -244665,11 +244656,11 @@ var init_beautify_css = __esm({
           module2.exports.Options = Options;
           module2.exports.normalizeOpts = _normalizeOpts;
           module2.exports.mergeOpts = _mergeOpts;
-        }),
+        },
         ,
         /* 8 */
         /***/
-        (function(module2) {
+        function(module2) {
           var regexp_has_sticky = RegExp.prototype.hasOwnProperty("sticky");
           function InputScanner(input_string) {
             this.__input = input_string || "";
@@ -244798,14 +244789,14 @@ var init_beautify_css = __esm({
             return start >= testVal.length && this.__input.substring(start - testVal.length, start).toLowerCase() === testVal;
           };
           module2.exports.InputScanner = InputScanner;
-        }),
+        },
         ,
         ,
         ,
         ,
         /* 13 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Directives(start_block_pattern, end_block_pattern) {
             start_block_pattern = typeof start_block_pattern === "string" ? start_block_pattern : start_block_pattern.source;
             end_block_pattern = typeof end_block_pattern === "string" ? end_block_pattern : end_block_pattern.source;
@@ -244830,11 +244821,11 @@ var init_beautify_css = __esm({
             return input.readUntilAfter(this.__directives_end_ignore_pattern);
           };
           module2.exports.Directives = Directives;
-        }),
+        },
         ,
         /* 15 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Beautifier = __webpack_require__2(16).Beautifier, Options = __webpack_require__2(17).Options;
           function css_beautify2(source_text, options) {
             var beautifier = new Beautifier(source_text, options);
@@ -244844,10 +244835,10 @@ var init_beautify_css = __esm({
           module2.exports.defaultOptions = function() {
             return new Options();
           };
-        }),
+        },
         /* 16 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Options = __webpack_require__2(17).Options;
           var Output = __webpack_require__2(2).Output;
           var InputScanner = __webpack_require__2(8).InputScanner;
@@ -245248,10 +245239,10 @@ var init_beautify_css = __esm({
             return sweetCode;
           };
           module2.exports.Beautifier = Beautifier;
-        }),
+        },
         /* 17 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var BaseOptions = __webpack_require__2(6).Options;
           function Options(options) {
             BaseOptions.call(this, options, "css");
@@ -245271,7 +245262,7 @@ var init_beautify_css = __esm({
           }
           Options.prototype = new BaseOptions();
           module2.exports.Options = Options;
-        })
+        }
         /******/
       ];
       var __webpack_module_cache__ = {};
@@ -245315,7 +245306,7 @@ var init_beautify_html = __esm({
         ,
         /* 2 */
         /***/
-        (function(module2) {
+        function(module2) {
           function OutputLine(parent) {
             this.__parent = parent;
             this.__character_count = 0;
@@ -245632,10 +245623,10 @@ var init_beautify_html = __esm({
             }
           };
           module2.exports.Output = Output;
-        }),
+        },
         /* 3 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Token(type, text, newlines, whitespace_before) {
             this.type = type;
             this.text = text;
@@ -245650,12 +245641,12 @@ var init_beautify_html = __esm({
             this.directives = null;
           }
           module2.exports.Token = Token;
-        }),
+        },
         ,
         ,
         /* 6 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Options(options, merge_child_field) {
             this.raw_options = _mergeOpts(options, merge_child_field);
             this.disabled = this._get_boolean("disabled");
@@ -245775,11 +245766,11 @@ var init_beautify_html = __esm({
           module2.exports.Options = Options;
           module2.exports.normalizeOpts = _normalizeOpts;
           module2.exports.mergeOpts = _mergeOpts;
-        }),
+        },
         ,
         /* 8 */
         /***/
-        (function(module2) {
+        function(module2) {
           var regexp_has_sticky = RegExp.prototype.hasOwnProperty("sticky");
           function InputScanner(input_string) {
             this.__input = input_string || "";
@@ -245908,10 +245899,10 @@ var init_beautify_html = __esm({
             return start >= testVal.length && this.__input.substring(start - testVal.length, start).toLowerCase() === testVal;
           };
           module2.exports.InputScanner = InputScanner;
-        }),
+        },
         /* 9 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var InputScanner = __webpack_require__2(8).InputScanner;
           var Token = __webpack_require__2(3).Token;
           var TokenStream = __webpack_require__2(10).TokenStream;
@@ -246001,10 +245992,10 @@ var init_beautify_html = __esm({
           };
           module2.exports.Tokenizer = Tokenizer2;
           module2.exports.TOKEN = TOKEN;
-        }),
+        },
         /* 10 */
         /***/
-        (function(module2) {
+        function(module2) {
           function TokenStream(parent_token) {
             this.__tokens = [];
             this.__tokens_length = this.__tokens.length;
@@ -246045,10 +246036,10 @@ var init_beautify_html = __esm({
             this.__tokens_length += 1;
           };
           module2.exports.TokenStream = TokenStream;
-        }),
+        },
         /* 11 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Pattern = __webpack_require__2(12).Pattern;
           function WhitespacePattern(input_scanner, parent) {
             Pattern.call(this, input_scanner, parent);
@@ -246112,10 +246103,10 @@ var init_beautify_html = __esm({
             return result;
           };
           module2.exports.WhitespacePattern = WhitespacePattern;
-        }),
+        },
         /* 12 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Pattern(input_scanner, parent) {
             this._input = input_scanner;
             this._starting_pattern = null;
@@ -246171,10 +246162,10 @@ var init_beautify_html = __esm({
           Pattern.prototype._update = function() {
           };
           module2.exports.Pattern = Pattern;
-        }),
+        },
         /* 13 */
         /***/
-        (function(module2) {
+        function(module2) {
           function Directives(start_block_pattern, end_block_pattern) {
             start_block_pattern = typeof start_block_pattern === "string" ? start_block_pattern : start_block_pattern.source;
             end_block_pattern = typeof end_block_pattern === "string" ? end_block_pattern : end_block_pattern.source;
@@ -246199,10 +246190,10 @@ var init_beautify_html = __esm({
             return input.readUntilAfter(this.__directives_end_ignore_pattern);
           };
           module2.exports.Directives = Directives;
-        }),
+        },
         /* 14 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Pattern = __webpack_require__2(12).Pattern;
           var template_names = {
             django: false,
@@ -246351,13 +246342,13 @@ var init_beautify_html = __esm({
             return resulting_string;
           };
           module2.exports.TemplatablePattern = TemplatablePattern;
-        }),
+        },
         ,
         ,
         ,
         /* 18 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Beautifier = __webpack_require__2(19).Beautifier, Options = __webpack_require__2(20).Options;
           function style_html(html_source, options, js_beautify2, css_beautify2) {
             var beautifier = new Beautifier(html_source, options, js_beautify2, css_beautify2);
@@ -246367,10 +246358,10 @@ var init_beautify_html = __esm({
           module2.exports.defaultOptions = function() {
             return new Options();
           };
-        }),
+        },
         /* 19 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var Options = __webpack_require__2(20).Options;
           var Output = __webpack_require__2(2).Output;
           var Tokenizer2 = __webpack_require__2(21).Tokenizer;
@@ -247002,10 +246993,10 @@ var init_beautify_html = __esm({
             return result;
           };
           module2.exports.Beautifier = Beautifier;
-        }),
+        },
         /* 20 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var BaseOptions = __webpack_require__2(6).Options;
           function Options(options) {
             BaseOptions.call(this, options, "html");
@@ -247125,10 +247116,10 @@ var init_beautify_html = __esm({
           }
           Options.prototype = new BaseOptions();
           module2.exports.Options = Options;
-        }),
+        },
         /* 21 */
         /***/
-        (function(module2, __unused_webpack_exports, __webpack_require__2) {
+        function(module2, __unused_webpack_exports, __webpack_require__2) {
           var BaseTokenizer = __webpack_require__2(9).Tokenizer;
           var BASETOKEN = __webpack_require__2(9).TOKEN;
           var Directives = __webpack_require__2(13).Directives;
@@ -247417,7 +247408,7 @@ var init_beautify_html = __esm({
           };
           module2.exports.Tokenizer = Tokenizer2;
           module2.exports.TOKEN = TOKEN;
-        })
+        }
         /******/
       ];
       var __webpack_module_cache__ = {};
@@ -247783,10 +247774,10 @@ var init_esm = __esm({
         return -1 === r3 || -1 === i2 || 0 === h2 || 1 === h2 && r3 === i2 - 1 && r3 === n3 + 1 ? "" : t6.slice(r3, i2);
       }, format: function(t6) {
         if (null === t6 || "object" != typeof t6) throw new TypeError('The "pathObject" argument must be of type Object. Received type ' + typeof t6);
-        return (function(t7, e3) {
+        return function(t7, e3) {
           var r3 = e3.dir || e3.root, n3 = e3.base || (e3.name || "") + (e3.ext || "");
           return r3 ? r3 === e3.root ? r3 + n3 : r3 + "/" + n3 : n3;
-        })(0, t6);
+        }(0, t6);
       }, parse: function(t6) {
         e2(t6);
         var r3 = { root: "", dir: "", base: "", ext: "", name: "" };
@@ -247826,9 +247817,9 @@ var init_esm = __esm({
       query;
       fragment;
       constructor(t5, e2, r2, n2, i2, o2 = false) {
-        "object" == typeof t5 ? (this.scheme = t5.scheme || a, this.authority = t5.authority || a, this.path = t5.path || a, this.query = t5.query || a, this.fragment = t5.fragment || a) : (this.scheme = /* @__PURE__ */ (function(t6, e3) {
+        "object" == typeof t5 ? (this.scheme = t5.scheme || a, this.authority = t5.authority || a, this.path = t5.path || a, this.query = t5.query || a, this.fragment = t5.fragment || a) : (this.scheme = /* @__PURE__ */ function(t6, e3) {
           return t6 || e3 ? t6 : "file";
-        })(t5, o2), this.authority = e2 || a, this.path = (function(t6, e3) {
+        }(t5, o2), this.authority = e2 || a, this.path = function(t6, e3) {
           switch (t6) {
             case "https":
             case "http":
@@ -247836,7 +247827,7 @@ var init_esm = __esm({
               e3 ? e3[0] !== c && (e3 = c + e3) : e3 = c;
           }
           return e3;
-        })(this.scheme, r2 || a), this.query = n2 || a, this.fragment = i2 || a, s(this, o2));
+        }(this.scheme, r2 || a), this.query = n2 || a, this.fragment = i2 || a, s(this, o2));
       }
       get fsPath() {
         return y(this, false);
@@ -247899,7 +247890,7 @@ var init_esm = __esm({
     w = r(975);
     x = w.posix || w;
     P = "/";
-    !(function(t5) {
+    !function(t5) {
       t5.joinPath = function(t6, ...e2) {
         return t6.with({ path: x.join(t6.path, ...e2) });
       }, t5.resolvePath = function(t6, ...e2) {
@@ -247916,7 +247907,7 @@ var init_esm = __esm({
       }, t5.extname = function(t6) {
         return x.extname(t6.path);
       };
-    })(_ || (_ = {}));
+    }(_ || (_ = {}));
   }
 });
 
@@ -263180,7 +263171,7 @@ var require_range = __commonJS({
 var require_comparator = __commonJS({
   "../../node_modules/semver/classes/comparator.js"(exports2, module2) {
     "use strict";
-    var ANY = /* @__PURE__ */ Symbol("SemVer ANY");
+    var ANY = Symbol("SemVer ANY");
     var Comparator = class _Comparator {
       static get ANY() {
         return ANY;
@@ -269622,7 +269613,70 @@ function compile(source, ctx = {}) {
       diagnostics.push({ code: err.code, message, start, end });
     }
   }
+  for (const h2 of header) {
+    if (h2.src === void 0) {
+      continue;
+    }
+    for (const found of codeInTsBlock(h2.text)) {
+      diagnostics.push({
+        code: "E_TS_BLOCK_CODE",
+        message: found.message,
+        start: h2.src + found.start,
+        end: h2.src + found.end
+      });
+    }
+  }
   return { text, mappings, tokens, repaired, diagnostics, html: blankHtml(source, tokens, off, inTemplate) };
+}
+var TYPE_DEFINITIONS = /* @__PURE__ */ new Set([
+  import_typescript.default.SyntaxKind.ImportDeclaration,
+  import_typescript.default.SyntaxKind.InterfaceDeclaration,
+  import_typescript.default.SyntaxKind.TypeAliasDeclaration,
+  import_typescript.default.SyntaxKind.ExportDeclaration,
+  import_typescript.default.SyntaxKind.EmptyStatement
+]);
+function isDeclared(node) {
+  return import_typescript.default.canHaveModifiers(node) && !!import_typescript.default.getModifiers(node)?.some((m2) => m2.kind === import_typescript.default.SyntaxKind.DeclareKeyword);
+}
+function variableKeyword(node) {
+  const flags = node.declarationList.flags;
+  if (flags & import_typescript.default.NodeFlags.Const) {
+    return "const";
+  }
+  return flags & import_typescript.default.NodeFlags.Let ? "let" : "var";
+}
+function describeCode(node) {
+  if (import_typescript.default.isVariableStatement(node)) {
+    return `"${variableKeyword(node)}"`;
+  }
+  if (import_typescript.default.isFunctionDeclaration(node)) {
+    return "A function";
+  }
+  if (import_typescript.default.isClassDeclaration(node)) {
+    return "A class";
+  }
+  if (import_typescript.default.isEnumDeclaration(node)) {
+    return "An enum";
+  }
+  if (import_typescript.default.isModuleDeclaration(node)) {
+    return "A namespace";
+  }
+  return import_typescript.default.isExpressionStatement(node) ? "An expression" : "A statement";
+}
+function codeInTsBlock(text) {
+  const sf = import_typescript.default.createSourceFile("ts_block.ts", text, import_typescript.default.ScriptTarget.ESNext, true, import_typescript.default.ScriptKind.TS);
+  const found = [];
+  for (const node of sf.statements) {
+    if (TYPE_DEFINITIONS.has(node.kind) || isDeclared(node)) {
+      continue;
+    }
+    found.push({
+      start: node.getStart(sf),
+      end: node.getEnd(),
+      message: `${describeCode(node)} does not belong in a @ts block, which only holds type definitions: use interface, type, import or declare`
+    });
+  }
+  return found;
 }
 function blankHtml(source, tokens, off, inTemplate = () => true) {
   const ranges = [];
