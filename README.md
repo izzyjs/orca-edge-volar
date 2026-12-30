@@ -75,12 +75,12 @@ gh repo edit <owner>/orca-edge-volar --add-topic orca-plugin
 
 ## Provenance
 
-`dist/` and this package are built from [izzyjs/edge-volar](https://github.com/izzyjs/edge-volar) at commit `1e9ac8316c71d967bcd85d6b875db3c6f86d8de7-dirty`. To reproduce them (`/tmp/orca-edge-volar` must be new or empty, since it is wiped):
+`dist/` and this package are built from [izzyjs/edge-volar](https://github.com/izzyjs/edge-volar) at commit `13b0e8c23bdf016d451d2e037be8b9f89652fad4`. To reproduce them (`/tmp/orca-edge-volar` must be new or empty, since it is wiped):
 
 ```sh
 git clone https://github.com/izzyjs/edge-volar.git
 cd edge-volar
-git checkout 1e9ac8316c71d967bcd85d6b875db3c6f86d8de7-dirty
+git checkout 13b0e8c23bdf016d451d2e037be8b9f89652fad4
 npm ci
 npm run build
 npm run package -w orca-edge-volar -- --out /tmp/orca-edge-volar
