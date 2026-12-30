@@ -271942,7 +271942,10 @@ function edgeNavigationPlugin(projectOf) {
 
 // ../language_server/src/server.ts
 var SKIP = /* @__PURE__ */ new Set(["node_modules", ".git", "dist", "build"]);
-function tsFor(dir) {
+function tsFor(dir, trusted) {
+  if (!trusted) {
+    return import_typescript3.default;
+  }
   try {
     return (0, import_node_module.createRequire)(import_node_path5.default.join(dir, "package.json"))("typescript");
   } catch {
@@ -272008,9 +272011,17 @@ function followSource(location) {
     return location;
   }
   const target2 = u.file(import_node_path5.default.resolve(import_node_path5.default.dirname(file), comment[1])).toString();
-  const at = { line: Number(comment[2]) - 1, character: Number(comment[3]) - 1 };
+  const at = {
+    line: Number(comment[2]) - 1,
+    character: Number(comment[3]) - 1
+  };
   const point = { start: at, end: at };
-  return "targetUri" in location ? { ...location, targetUri: target2, targetRange: point, targetSelectionRange: point } : { ...location, uri: target2, range: point };
+  return "targetUri" in location ? {
+    ...location,
+    targetUri: target2,
+    targetRange: point,
+    targetSelectionRange: point
+  } : { ...location, uri: target2, range: point };
 }
 function startServer() {
   const connection = (0, import_node.createConnection)();
@@ -272043,7 +272054,10 @@ function startServer() {
       return null;
     }
     try {
-      const result = token ? await connection.sendRequest("tsserver/request", { command, args }, token) : await connection.sendRequest("tsserver/request", { command, args });
+      const result = token ? await connection.sendRequest("tsserver/request", { command, args }, token) : await connection.sendRequest("tsserver/request", {
+        command,
+        args
+      });
       return result ?? null;
     } catch {
       return null;
@@ -272102,10 +272116,14 @@ function startServer() {
       return dedupeCompletions(result.filter(isTemplateScope));
     }
     if (result && "items" in result) {
-      return { ...result, items: dedupeCompletions(result.items.filter(isTemplateScope)) };
+      return {
+        ...result,
+        items: dedupeCompletions(result.items.filter(isTemplateScope))
+      };
     }
     return result;
   });
+  const syncIfTrusted = (root, plugins) => trusted ? sync(root, plugins) : [];
   const projectPlugins = async (root) => {
     const plugins = [configPlugin(root), ...await loadPlugins(root, { trusted, log })].filter(
       (p2) => !!p2
@@ -272143,8 +272161,8 @@ function startServer() {
     }
     const initOptions = params.initializationOptions;
     trusted = initOptions?.trusted !== false;
-    hybridMode = initOptions?.hybridMode === true;
-    const ts3 = hybridMode ? import_typescript3.default : tsFor(workspaceRoot);
+    hybridMode = trusted && initOptions?.hybridMode === true;
+    const ts3 = hybridMode ? import_typescript3.default : tsFor(workspaceRoot, trusted);
     if (hybridMode) {
       const ver = initOptions?.tsVersion ? ` ${initOptions.tsVersion}` : "";
       log(`[edge-lsp] Hybrid Mode (delegating TypeScript${ver} to editor tsserver)`);
@@ -272166,14 +272184,20 @@ function startServer() {
       const rel = import_node_path5.default.relative(workspaceRoot, root) || ".";
       if (trusted) {
         const names = plugins.map((p2) => p2.name).join(", ") || "no plug-ins";
-        log(`[edge-lsp] project ${rel}: synced ${sync(root, plugins).length} files into ${OUT_DIR} (${names})`);
+        log(`[edge-lsp] project ${rel}: synced ${syncIfTrusted(root, plugins).length} files into ${OUT_DIR} (${names})`);
       } else {
         log(`[edge-lsp] project ${rel}: untrusted workspace, plug-ins disabled`);
       }
     }
-    const project = hybridMode ? (0, import_node.createSimpleProject)([edgeLanguagePlugin(getCtx)]) : (0, import_node.createTypeScriptProject)(ts3, void 0, ({ projectHost, configFileName }) => {
+    const project = hybridMode ? (0, import_node.createSimpleProject)([edgeLanguagePlugin(getCtx)]) : (0, import_node.createTypeScriptProject)(ts3, void 0, ({ projectHost, configFileName, sys }) => {
       const base = projectHost.getScriptFileNames.bind(projectHost);
       const projectDir = configFileName ? import_node_path5.default.dirname(configFileName) : void 0;
+      const runtimeDts = !trusted && projectDir ? import_node_path5.default.join(projectDir, OUT_DIR, "runtime.d.ts").replaceAll("\\", "/") : void 0;
+      if (runtimeDts) {
+        const { fileExists, readFile } = sys;
+        sys.fileExists = (file) => file === runtimeDts || fileExists(file);
+        sys.readFile = (file, encoding) => file === runtimeDts ? RUNTIME_DTS : readFile(file, encoding);
+      }
       projectHost.getScriptFileNames = () => {
         const openEdges = /* @__PURE__ */ new Set();
         for (const doc of server2.documents.all()) {
@@ -272187,7 +272211,7 @@ function startServer() {
           return names;
         }
         const seen = new Set(names);
-        for (const file of extraDtsFor(projectDir)) {
+        for (const file of runtimeDts ? [runtimeDts] : extraDtsFor(projectDir)) {
           if (!seen.has(file)) {
             names.push(file);
           }
@@ -272293,7 +272317,10 @@ function startServer() {
         const uri = u.parse(document.uri);
         if (uri.path.endsWith(".edge")) {
           const p2 = projectFor(uri.fsPath);
-          void tsserverRequest("_edge:close", { file: virtualTsPath(uri.fsPath), projectRoot: p2?.root });
+          void tsserverRequest("_edge:close", {
+            file: virtualTsPath(uri.fsPath),
+            projectRoot: p2?.root
+          });
         }
       });
     }
@@ -272312,7 +272339,7 @@ function startServer() {
         if (reload) {
           void reloadProject(p2).catch((err) => log(`[edge-lsp] reload error: ${String(err)}`));
         } else {
-          reportWritten(sync(p2.root, p2.plugins));
+          reportWritten(syncIfTrusted(p2.root, p2.plugins));
           void recompileOpen(p2).catch((err) => log(`[edge-lsp] recompile error: ${String(err)}`));
         }
       }, 400);
@@ -272370,7 +272397,7 @@ function startServer() {
     p2.plugins = await projectPlugins(p2.root);
     p2.views = viewsDirs(p2.root, p2.plugins);
     p2.tagCache.at = 0;
-    const written = trusted ? sync(p2.root, p2.plugins) : [];
+    const written = syncIfTrusted(p2.root, p2.plugins);
     const names = p2.plugins.map((plugin) => plugin.name).join(", ") || "no plug-ins";
     log(`[edge-lsp] project ${import_node_path5.default.relative(workspaceRoot, p2.root) || "."}: plug-ins reloaded (${names})`);
     reportWritten(written);
